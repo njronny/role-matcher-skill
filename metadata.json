@@ -1,0 +1,19 @@
+{
+  "name": "role-matcher",
+  "version": "1.0.0",
+  "description": "根据角色特点搜索影视/现实原型，一键生成完整角色包（SOUL+AGENTS+USER），支持评分、历史记录、用户反馈学习、MBTI/DISC性格模型",
+  "author": "Ronny (njronny)",
+  "homepage": "https://github.com/njronny/role-matcher",
+  "keywords": [
+    "role",
+    "character",
+    "persona",
+    "prototype",
+    "mbti",
+    "disc",
+    "影视",
+    "原型",
+    "角色"
+  ],
+  "license": "MIT"
+}
